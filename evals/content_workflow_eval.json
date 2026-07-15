@@ -1,0 +1,26 @@
+{
+  "name": "content-workflow-contract-eval",
+  "description": "Offline checks for agent architecture expected by the system-design rubric.",
+  "checks": [
+    {
+      "id": "tool-json-schemas",
+      "expectation": "Every public tool declares required JSON-schema parameters and rejects additional properties."
+    },
+    {
+      "id": "context-memory",
+      "expectation": "Session state persists to disk and compacts old turns into a summary."
+    },
+    {
+      "id": "model-routing",
+      "expectation": "Different workflow intents can route to different configured models."
+    },
+    {
+      "id": "guardrails-human-review",
+      "expectation": "High-risk topics and PII can trigger a durable human-review request."
+    },
+    {
+      "id": "observability",
+      "expectation": "Tool and workflow events are emitted as structured JSON with PII redaction."
+    }
+  ]
+}
